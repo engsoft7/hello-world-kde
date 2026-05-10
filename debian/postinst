@@ -1,0 +1,5 @@
+#!/bin/bash
+chmod +x /usr/bin/hello-world-kde
+echo "✅ Hello World KDE instalado!"
+echo "   Execute: hello-world-kde"
+echo "   Ou abra pelo menu: Aplicativos > Utilitários"

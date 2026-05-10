@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Hello World KDE
+Comment=Aplicativo Hello World para KDE Neon
+Exec=hello-world-kde
+Icon=hello-world-kde
+Terminal=false
+Categories=Utility;
+Keywords=hello;world;exemplo;example;
