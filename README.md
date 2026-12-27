@@ -34,7 +34,7 @@ sudo apt install -f
 ### 🐍 Opção 2 — Rodar pelo código fonte
 
 ```bash
-git clone https://github.com/seu-usuario/hello-world-kde.git
+git clone https://github.com/engsoft7/hello-world-kde.git
 cd hello-world-kde
 sudo apt install python3-pyqt5
 python3 src/hello_world.py
@@ -96,4 +96,4 @@ hello-world-kde/
 
 ## 📄 Licença
 
-MIT © [seu-usuario](https://github.com/seu-usuario)
+MIT © [engsoft7](https://github.com/engsoft7)

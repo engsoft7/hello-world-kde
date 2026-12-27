@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Hello World KDE — Simple Hello World app for KDE Neon
-Author: seu-usuario
+Author: engsoft7
 License: MIT
 """
 

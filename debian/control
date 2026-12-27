@@ -4,7 +4,7 @@ Section: utils
 Priority: optional
 Architecture: all
 Depends: python3, python3-pyqt5
-Maintainer: seu-usuario <seu@email.com>
+Maintainer: engsoft7 <engsoft7@users.noreply.github.com>
 Description: Hello World para KDE Neon
  Aplicativo simples que exibe Hello World
  usando Python 3 e PyQt5. Tema Catppuccin Mocha.
